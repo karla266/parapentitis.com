@@ -34,7 +34,7 @@ button, a { -webkit-tap-highlight-color: transparent; }
 .button-outline { border: 1px solid #ffffff55; color: #fff; background: #11181533; }
 .button-outline:hover { background: #ffffff14; }
 .hero { position: relative; isolation: isolate; min-height: 740px; display: flex; align-items: center; overflow: hidden; background: #263d39; }
-.hero-photo { position: absolute; inset: 0; z-index: -3; background-image: url("https://commons.wikimedia.org/wiki/Special:Redirect/file/Paragliding_%284532267391%29.jpg"), url("/public/flight-landscape.svg"); background-size: cover; background-position: center; }
+.hero-photo { position: absolute; inset: 0; z-index: -3; background-image: url("/public/images/parapente-fortin-hero.webp"), url("/public/flight-landscape.svg"); background-size: cover; background-position: center; }
 .hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, #0b1514e8 0%, #0b1514a6 45%, #0b151426 100%), linear-gradient(0deg, #111815 0%, transparent 35%); z-index: -2; }
 .hero h1 { font-size: clamp(3.1rem, 7vw, 6.4rem); line-height: .99; font-weight: 800; letter-spacing: -.065em; max-width: 860px; }
 .hero-copy { max-width: 490px; color: #e0e5df; line-height: 1.75; }
