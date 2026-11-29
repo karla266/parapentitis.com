@@ -1,178 +1,353 @@
-﻿<!DOCTYPE html>
-<html lang="es" class="scroll-smooth">
+<!DOCTYPE html>
+<html lang="es-MX" class="scroll-smooth">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Parapentitis â¢ Escuela y Vuelos en Parapente en FortÃ­n de las Flores</title>
-    <meta name="description" content="Vuela sobre el Pico de Orizaba con Salvador Lara. Vuelos tÃ¡ndem certificados APPI, cursos de pilotaje y expediciones outdoor en Veracruz.">
-    
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Parapentitis • Escuela APPI y Vuelos en Parapente en Fortín de las Flores</title>
+    <meta name="description" content="Vuela en parapente tándem sobre Fortín de las Flores y el Pico de Orizaba con Salvador Lara. Vuelos certificados APPI desde $1,650 MXN, Experiencia Completa y cursos de pilotaje en Veracruz." />
+    <link rel="canonical" href="https://www.parapentitis.com/" />
+    <meta name="robots" content="index, follow" />
+
+    <!-- Open Graph / Twitter -->
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="es_MX" />
+    <meta property="og:site_name" content="Parapentitis" />
+    <meta property="og:title" content="Parapentitis • Vuela en Parapente en Fortín de las Flores, Veracruz" />
+    <meta property="og:description" content="Reserva tu vuelo tándem desde $1,650 MXN o inscríbete a los cursos certificados APPI con Salvador Lara en Fortín de las Flores y Orizaba." />
+    <meta property="og:image" content="https://www.parapentitis.com/public/images/parapente-fortin-hero.webp" />
+    <meta property="og:image:alt" content="Vuelo real en parapente sobre el valle verde de Fortín de las Flores, Veracruz" />
+    <meta property="og:url" content="https://www.parapentitis.com/" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Parapentitis • Escuela APPI y Vuelos Tándem en Fortín de las Flores" />
+    <meta name="twitter:description" content="Vuelos en parapente tándem desde $1,650 MXN y escuela certificada APPI en Veracruz. Reservación oficial en línea." />
+    <meta name="twitter:image" content="https://www.parapentitis.com/public/images/parapente-fortin-hero.webp" />
+
+    <!-- JSON-LD SportsActivityLocation & LocalBusiness -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": ["SportsActivityLocation", "LocalBusiness"],
+      "name": "Parapentitis",
+      "alternateName": "Parapentitis Escuela de Parapente APPI",
+      "description": "Escuela oficial certificada APPI y operadora de vuelos en parapente tándem en Fortín de las Flores y la región del Pico de Orizaba, Veracruz. Dirigida por Salvador Lara dentro del ecosistema Basecamp 420.",
+      "url": "https://www.parapentitis.com/",
+      "image": [
+        "https://www.parapentitis.com/public/images/parapente-fortin-hero.webp",
+        "https://www.parapentitis.com/public/images/vuelo-tandem-fortin.webp",
+        "https://www.parapentitis.com/public/images/escuela-appi-practica.webp",
+        "https://www.parapentitis.com/public/images/despegue-cerro-fortin.webp"
+      ],
+      "telephone": "+522727258748",
+      "priceRange": "$1,650 - $35,000 MXN",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Fortín de las Flores",
+        "addressRegion": "Veracruz",
+        "addressCountry": "MX"
+      },
+      "areaServed": [
+        { "@type": "City", "name": "Fortín de las Flores" },
+        { "@type": "City", "name": "Orizaba" },
+        { "@type": "City", "name": "Córdoba" }
+      ],
+      "founder": {
+        "@type": "Person",
+        "name": "Salvador Lara",
+        "jobTitle": "Instructor Certificado APPI"
+      },
+      "parentOrganization": {
+        "@type": "Organization",
+        "name": "Basecamp 420",
+        "url": "https://www.basecamp420.com/"
+      },
+      "sameAs": [
+        "https://www.youtube.com/@Basecamp420Trepacerros",
+        "https://www.instagram.com/basecamp_420/",
+        "https://www.facebook.com/Basecamp420Orizaba"
+      ],
+      "hasOfferCatalog": {
+        "@type": "OfferCatalog",
+        "name": "Tarifas Oficiales de Vuelo y Cursos APPI",
+        "itemListElement": [
+          {
+            "@type": "Offer",
+            "name": "Vuelo Tándem en Parapente",
+            "price": "1650",
+            "priceCurrency": "MXN",
+            "url": "https://www.basecamp420.com/vuelos"
+          },
+          {
+            "@type": "Offer",
+            "name": "Experiencia Completa de Vuelo Tándem",
+            "price": "2800",
+            "priceCurrency": "MXN",
+            "url": "https://www.basecamp420.com/checkout"
+          },
+          {
+            "@type": "Offer",
+            "name": "Curso de Pilotaje APPI (Contado)",
+            "price": "30000",
+            "priceCurrency": "MXN",
+            "url": "https://www.basecamp420.com/cursos"
+          },
+          {
+            "@type": "Offer",
+            "name": "Curso de Pilotaje APPI (Plan 6 Meses)",
+            "price": "35000",
+            "priceCurrency": "MXN",
+            "url": "https://www.basecamp420.com/cursos"
+          }
+        ]
+      }
+    }
+    </script>
+
     <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
-    
-    <!-- Open Graph para WhatsApp y redes sociales -->
-    <meta property="og:title" content="Parapentitis â¢ Vuela en Parapente en FortÃ­n de las Flores">
-    <meta property="og:description" content="Reserva tu vuelo en tÃ¡ndem con pilotos certificados APPI. Â¡Aventura y seguridad aseguradas!">
-    <meta property="og:image" content="https://basecamp420.com/uploads/covers/parapentitis-hero.webp">
-    <meta property="og:url" content="https://parapentitis.com">
 
     <style>
         @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap');
         body { font-family: 'Plus Jakarta Sans', sans-serif; }
+        .tabular-nums { font-variant-numeric: tabular-nums; }
     </style>
 </head>
 <body class="bg-zinc-950 text-zinc-100 antialiased selection:bg-emerald-500 selection:text-black">
 
-    <!-- Header / Barra de NavegaciÃ³n -->
-    <header class="fixed top-0 left-0 right-0 z-50 border-b border-zinc-800/80 bg-zinc-950/80 backdrop-blur-md">
+    <!-- Header / Barra de Navegación -->
+    <header class="fixed top-0 left-0 right-0 z-50 border-b border-zinc-800/80 bg-zinc-950/85 backdrop-blur-md">
         <div class="mx-auto flex max-w-7xl items-center justify-between px-6 py-4">
-            <div class="flex items-center gap-3">
+            <a href="#" class="flex items-center gap-3">
                 <span class="rounded-xl bg-emerald-500/20 px-3 py-1 font-mono text-xs font-bold text-emerald-400 border border-emerald-500/40">
                     APPI CERTIFIED
                 </span>
                 <span class="text-xl font-extrabold tracking-tight text-white">Parapentitis</span>
-            </div>
+            </a>
             <nav class="hidden md:flex items-center gap-8 text-sm font-semibold text-zinc-300">
-                <a href="#vuelos" class="hover:text-emerald-400 transition">Vuelos TÃ¡ndem</a>
+                <a href="#vuelos" class="hover:text-emerald-400 transition">Vuelos Tándem</a>
+                <a href="#tarifas" class="hover:text-emerald-400 transition">Tarifas Oficiales</a>
                 <a href="#cursos" class="hover:text-emerald-400 transition">Cursos APPI</a>
                 <a href="#nosotros" class="hover:text-emerald-400 transition">Instructor</a>
-                <a href="https://www.basecamp420.com" target="_blank" class="hover:text-emerald-400 transition">Tienda Basecamp 420</a>
+                <a href="https://www.basecamp420.com/vuelos" class="hover:text-emerald-400 transition">Basecamp 420</a>
             </nav>
-            <a href="https://wa.me/522727258748?text=Hola%20Parapentitis,%20quiero%20informaciÃ³n%20para%20reservar%20un%20vuelo%20en%20parapente." 
-               target="_blank" 
+            <a href="https://www.basecamp420.com/calendario?utm_source=parapentitis&amp;utm_medium=header_cta"
                class="rounded-xl bg-emerald-500 px-5 py-2.5 text-sm font-bold text-black transition hover:bg-emerald-400 shadow-lg shadow-emerald-500/20">
-               Reservar por WhatsApp
+                Reservar en Línea
             </a>
         </div>
     </header>
 
     <!-- Hero Section -->
     <section class="relative flex min-h-[90vh] items-center justify-center bg-zinc-900 px-6 pt-24 text-center">
-        <!-- Imagen de fondo con overlay oscuro -->
+        <!-- Fotografía real de parapente en Fortín de las Flores con overlay oscuro -->
         <div class="absolute inset-0 z-0 overflow-hidden">
-            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/70 to-zinc-950/40 z-10"></div>
-            <img src="https://images.unsplash.com/photo-1510337550647-e84f83e341ca?q=80&w=1920&auto=format&fit=crop" 
-                 alt="Parapente en FortÃ­n de las Flores" 
-                 class="h-full w-full object-cover opacity-40 scale-105">
+            <div class="absolute inset-0 bg-gradient-to-t from-zinc-950 via-zinc-950/65 to-zinc-950/35 z-10"></div>
+            <img src="/public/images/parapente-fortin-hero.webp"
+                 alt="Vuelo real en parapente sobre el valle de Fortín de las Flores, Veracruz"
+                 width="1033"
+                 height="581"
+                 fetchpriority="high"
+                 class="h-full w-full object-cover object-center opacity-60 scale-105" />
         </div>
 
         <div class="relative z-20 mx-auto max-w-4xl py-12">
-            <span class="inline-block rounded-full bg-emerald-500/10 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-emerald-400 border border-emerald-500/30 mb-6">
-                Despegues desde FortÃ­n de las Flores, Veracruz
+            <span class="inline-block rounded-full bg-emerald-500/15 px-4 py-1.5 text-xs font-bold uppercase tracking-widest text-emerald-300 border border-emerald-500/40 mb-6">
+                Despegues reales desde Fortín de las Flores, Veracruz
             </span>
             <h1 class="text-4xl font-black tracking-tight text-white sm:text-6xl md:text-7xl">
                 Siente la libertad de volar sobre el <span class="text-emerald-400">Pico de Orizaba</span>
             </h1>
-            <p class="mx-auto mt-6 max-w-2xl text-lg text-zinc-300">
+            <p class="mx-auto mt-6 max-w-2xl text-lg text-zinc-200">
                 Vive la experiencia del vuelo libre con instructores certificados APPI. Seguridad, adrenalina y paisajes incomparables con Salvador Lara y el equipo de Parapentitis.
             </p>
             <div class="mt-10 flex flex-col sm:flex-row justify-center gap-4">
-                <a href="https://wa.me/522727258748?text=Hola%20Salvador,%20quiero%20agendar%20mi%20vuelo%20en%20parapente." 
-                   target="_blank"
+                <a href="https://www.basecamp420.com/calendario?utm_source=parapentitis&amp;utm_medium=hero_cta"
                    class="rounded-2xl bg-emerald-500 px-8 py-4 text-base font-extrabold text-black transition hover:bg-emerald-400 shadow-xl shadow-emerald-500/20">
-                    Agendar Vuelo TÃ¡mdem
+                    Agendar Vuelo Tándem ($1,650 MXN)
                 </a>
-                <a href="#cursos" 
-                   class="rounded-2xl border border-zinc-700 bg-zinc-900/80 px-8 py-4 text-base font-semibold text-white transition hover:bg-zinc-800">
+                <a href="https://www.basecamp420.com/cursos?utm_source=parapentitis&amp;utm_medium=hero_secondary"
+                   class="rounded-2xl border border-zinc-600 bg-zinc-900/85 px-8 py-4 text-base font-semibold text-white transition hover:bg-zinc-800">
                     Conocer Cursos APPI
                 </a>
             </div>
         </div>
     </section>
 
-    <!-- SecciÃ³n de Experiencias / Servicios -->
+    <!-- Sección de Experiencias y Tarifas Oficiales -->
     <section id="vuelos" class="py-24 px-6 bg-zinc-950">
-        <div class="mx-auto max-w-7xl">
+        <div id="tarifas" class="mx-auto max-w-7xl">
             <div class="text-center max-w-3xl mx-auto mb-16">
-                <h2 class="text-3xl font-extrabold text-white sm:text-4xl">Nuestras Experiencias de Vuelo</h2>
-                <p class="mt-4 text-zinc-400">Elige tu aventura en el aire con respaldo profesional y equipo de alta gama (MacPara).</p>
+                <span class="text-emerald-400 font-mono text-xs uppercase tracking-widest font-bold">Tarifas Oficiales 2026 • Reserva Protegida</span>
+                <h2 class="text-3xl font-extrabold text-white sm:text-4xl mt-2">Nuestras Experiencias de Vuelo</h2>
+                <p class="mt-4 text-zinc-400">Elige tu aventura en el aire con respaldo profesional, equipo de alta gama (MacPara) y reservación directa en el embudo oficial de Basecamp 420.</p>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Card 1 -->
-                <div class="rounded-3xl border border-zinc-800 bg-zinc-900/60 p-8 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                <!-- Card 1: Vuelo Tándem -->
+                <article class="rounded-3xl border border-zinc-800 bg-zinc-900/70 overflow-hidden flex flex-col justify-between hover:border-emerald-500/50 transition">
                     <div>
-                        <div class="h-12 w-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold text-xl mb-6 border border-emerald-500/20">01</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Vuelo TÃ¡ndem Comercial</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">
-                            Vuela acompaÃ±ado de un piloto instructor certificado. No necesitas experiencia previa. Incluye equipo completo y opciÃ³n de video GoPro.
-                        </p>
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-zinc-900">
+                            <img src="/public/images/vuelo-tandem-fortin.webp"
+                                 alt="Vuelo tándem en parapente sobre las montañas verdes de Fortín de las Flores"
+                                 width="900"
+                                 height="675"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                        </div>
+                        <div class="p-8 pb-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="h-10 w-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold text-sm border border-emerald-500/20">01</span>
+                                <span class="rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-400">Sin experiencia previa</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Vuelo Tándem Comercial</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">
+                                Vuela acompañado de un piloto instructor certificado APPI desde Fortín de las Flores. Incluye equipo completo certificado y briefing previo al despegue.
+                            </p>
+                        </div>
                     </div>
-                    <div class="mt-8 border-t border-zinc-800 pt-6 flex items-center justify-between">
-                        <span class="text-emerald-400 font-bold text-lg">Cupos Abiertos</span>
-                        <a href="https://wa.me/522727258748?text=Hola,%20quiero%20reservar%20un%20vuelo%20tandem." target="_blank" class="text-xs font-bold uppercase tracking-wider text-white bg-zinc-800 px-4 py-2 rounded-xl hover:bg-zinc-700 transition">Reservar â</a>
+                    <div class="px-8 pb-8">
+                        <div class="mt-4 border-t border-zinc-800 pt-6 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Tarifa Oficial</span>
+                                <span class="text-emerald-400 font-extrabold text-xl tabular-nums">$1,650 MXN</span>
+                            </div>
+                            <a href="https://www.basecamp420.com/vuelos?utm_source=parapentitis&amp;utm_medium=card_tandem"
+                               class="text-xs font-bold uppercase tracking-wider text-black bg-emerald-500 px-4 py-2.5 rounded-xl hover:bg-emerald-400 transition">
+                                Reservar →
+                            </a>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Card 2 -->
-                <div id="cursos" class="rounded-3xl border border-zinc-800 bg-zinc-900/60 p-8 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                <!-- Card 2: Experiencia Completa -->
+                <article class="rounded-3xl border border-emerald-500/40 bg-zinc-900/80 overflow-hidden flex flex-col justify-between shadow-xl shadow-emerald-950/30 hover:border-emerald-400 transition">
                     <div>
-                        <div class="h-12 w-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold text-xl mb-6 border border-emerald-500/20">02</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Escuela de Pilotaje APPI</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">
-                            FormaciÃ³n profesional desde nivel principiante (A1/A2) hasta perfeccionamiento y maniobras SIV con estÃ¡ndares internacionales.
-                        </p>
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-zinc-900">
+                            <img src="/public/images/despegue-cerro-fortin.webp"
+                                 alt="Despegue real de parapente desde ladera verde en Fortín de las Flores, Veracruz"
+                                 width="1000"
+                                 height="749"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                        </div>
+                        <div class="p-8 pb-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="h-10 w-10 rounded-xl bg-emerald-500/15 flex items-center justify-center text-emerald-400 font-bold text-sm border border-emerald-500/30">02</span>
+                                <span class="rounded-full bg-emerald-500/20 border border-emerald-500/40 px-3 py-1 text-xs font-bold text-emerald-300">Más Popular</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Experiencia Completa</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">
+                                Vuelo tándem extendido con logística integral de montaña, video de acción en alta definición y acompañamiento completo del equipo Basecamp 420 en Fortín y Orizaba.
+                            </p>
+                        </div>
                     </div>
-                    <div class="mt-8 border-t border-zinc-800 pt-6 flex items-center justify-between">
-                        <span class="text-emerald-400 font-bold text-lg">Inicia PrÃ³ximo Mes</span>
-                        <a href="https://wa.me/522727258748?text=Hola,%20me%20interesan%20los%20cursos%20de%20pilotaje%20APPI." target="_blank" class="text-xs font-bold uppercase tracking-wider text-white bg-zinc-800 px-4 py-2 rounded-xl hover:bg-zinc-700 transition">Informes â</a>
+                    <div class="px-8 pb-8">
+                        <div class="mt-4 border-t border-zinc-800 pt-6 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Paquete Integral</span>
+                                <span class="text-emerald-400 font-extrabold text-xl tabular-nums">$2,800 MXN</span>
+                            </div>
+                            <a href="https://www.basecamp420.com/checkout?utm_source=parapentitis&amp;utm_medium=card_completa&amp;servicio=experiencia-completa"
+                               class="text-xs font-bold uppercase tracking-wider text-black bg-emerald-500 px-4 py-2.5 rounded-xl hover:bg-emerald-400 transition">
+                                Apartar →
+                            </a>
+                        </div>
                     </div>
-                </div>
+                </article>
 
-                <!-- Card 3 -->
-                <div class="rounded-3xl border border-zinc-800 bg-zinc-900/60 p-8 flex flex-col justify-between hover:border-emerald-500/50 transition">
+                <!-- Card 3: Escuela de Pilotaje APPI -->
+                <article id="cursos" class="rounded-3xl border border-zinc-800 bg-zinc-900/70 overflow-hidden flex flex-col justify-between hover:border-emerald-500/50 transition">
                     <div>
-                        <div class="h-12 w-12 rounded-2xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold text-xl mb-6 border border-emerald-500/20">03</div>
-                        <h3 class="text-xl font-bold text-white mb-2">Expediciones Outdoor & Renta</h3>
-                        <p class="text-zinc-400 text-sm leading-relaxed">
-                            Alianza con Basecamp 420 para renta de equipo certificado, logÃ­stica de montaÃ±a y vuelos en las mejores zonas de Veracruz y la regiÃ³n.
-                        </p>
+                        <div class="aspect-[4/3] w-full overflow-hidden bg-zinc-900">
+                            <img src="/public/images/escuela-appi-practica.webp"
+                                 alt="Práctica de inflado y control en tierra en la Escuela de Pilotaje APPI Parapentitis"
+                                 width="941"
+                                 height="705"
+                                 loading="lazy"
+                                 class="h-full w-full object-cover transition duration-500 hover:scale-105" />
+                        </div>
+                        <div class="p-8 pb-4">
+                            <div class="flex items-center justify-between mb-4">
+                                <span class="h-10 w-10 rounded-xl bg-emerald-500/10 flex items-center justify-center text-emerald-400 font-bold text-sm border border-emerald-500/20">03</span>
+                                <span class="rounded-full bg-emerald-500/10 border border-emerald-500/30 px-3 py-1 text-xs font-bold text-emerald-400">Certificación Internacional</span>
+                            </div>
+                            <h3 class="text-xl font-bold text-white mb-2">Escuela de Pilotaje APPI</h3>
+                            <p class="text-zinc-400 text-sm leading-relaxed">
+                                Formación profesional desde nivel principiante (A1/A2) hasta perfeccionamiento y maniobras SIV con estándares internacionales APPI y equipo escolar certificado.
+                            </p>
+                        </div>
                     </div>
-                    <div class="mt-8 border-t border-zinc-800 pt-6 flex items-center justify-between">
-                        <span class="text-emerald-400 font-bold text-lg">Soporte TÃ©cnico</span>
-                        <a href="https://wa.me/522727258748?text=Hola,%20necesito%20info%20sobre%20renta%20o%20equipo." target="_blank" class="text-xs font-bold uppercase tracking-wider text-white bg-zinc-800 px-4 py-2 rounded-xl hover:bg-zinc-700 transition">Consultar â</a>
+                    <div class="px-8 pb-8">
+                        <div class="mt-4 border-t border-zinc-800 pt-6 flex items-center justify-between gap-3">
+                            <div>
+                                <span class="text-[11px] uppercase tracking-wider text-zinc-500 block">Contado / Plan 6 Meses</span>
+                                <span class="text-emerald-400 font-extrabold text-lg tabular-nums block">$30,000 MXN</span>
+                                <span class="text-zinc-400 text-xs tabular-nums">$35,000 MXN a 6 meses</span>
+                            </div>
+                            <a href="https://www.basecamp420.com/cursos?utm_source=parapentitis&amp;utm_medium=card_appi"
+                               class="text-xs font-bold uppercase tracking-wider text-white bg-zinc-800 px-4 py-2.5 rounded-xl hover:bg-zinc-700 transition">
+                                Inscribirme →
+                            </a>
+                        </div>
                     </div>
-                </div>
+                </article>
             </div>
         </div>
     </section>
 
-    <!-- SecciÃ³n de Alianza & Instructor -->
+    <!-- Sección de Alianza & Instructor -->
     <section id="nosotros" class="py-20 px-6 bg-zinc-900/40 border-y border-zinc-800/80">
         <div class="mx-auto max-w-5xl grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
             <div>
                 <span class="text-emerald-400 font-mono text-xs uppercase tracking-widest font-bold">Liderazgo Profesional</span>
                 <h2 class="text-3xl font-extrabold text-white mt-2 mb-4">Dirigido por Salvador Lara</h2>
                 <p class="text-zinc-300 text-sm leading-relaxed mb-4">
-                    Piloto instructor certificado por la APPI (Association of Paragliding Pilots and Instructors) con aÃ±os de experiencia guiando despegues seguros en FortÃ­n de las Flores y cumbres de MÃ©xico.
+                    Piloto instructor certificado por la APPI (Association of Paragliding Pilots and Instructors) con años de experiencia guiando despegues seguros en Fortín de las Flores y cumbres de México.
                 </p>
                 <p class="text-zinc-400 text-sm leading-relaxed">
-                    Trabajamos de la mano con <strong class="text-white">Basecamp 420</strong> para ofrecerte una experiencia integral de aventura, equipo especializado y logÃ­stica en Orizaba y sus alrrededores.
+                    Trabajamos de la mano con <strong class="text-white">Basecamp 420</strong> para ofrecerte una experiencia integral de aventura, equipo especializado y logística en Orizaba y sus alrededores.
                 </p>
+                <div class="mt-6 flex flex-wrap gap-3 text-xs font-semibold text-zinc-300">
+                    <span class="rounded-lg bg-zinc-900 border border-zinc-800 px-3 py-1.5">Despegues: 10:00, 12:00, 14:00 y 16:00 hrs</span>
+                    <span class="rounded-lg bg-zinc-900 border border-zinc-800 px-3 py-1.5">Zona: Fortín de las Flores • Altas Montañas</span>
+                </div>
             </div>
             <div class="rounded-3xl border border-zinc-800 bg-zinc-900 p-8 text-center relative overflow-hidden">
                 <div class="absolute inset-0 bg-gradient-to-br from-emerald-500/10 to-transparent pointer-events-none"></div>
-                <h3 class="text-xl font-bold text-white mb-2">Â¿Listo para despegar?</h3>
-                <p class="text-zinc-400 text-sm mb-6">Consulta condiciones meteorolÃ³gicas del dÃ­a y aparta tu horario por WhatsApp.</p>
-                <a href="https://wa.me/522727258748?text=Hola%20Salvador,%20quiero%20saber%20el%20clima%20y%20disponibilidad%20para%20volar." 
-                   target="_blank"
-                   class="inline-block w-full rounded-xl bg-emerald-500 py-3.5 text-sm font-bold text-black transition hover:bg-emerald-400">
-                    Hablar con Salvador Lara
-                </a>
+                <h3 class="text-xl font-bold text-white mb-2">¿Listo para despegar?</h3>
+                <p class="text-zinc-400 text-sm mb-6">Consulta fechas disponibles, ventanas meteorológicas y aparta tu lugar en el calendario oficial de vuelos.</p>
+                <div class="flex flex-col gap-3">
+                    <a href="https://www.basecamp420.com/calendario?utm_source=parapentitis&amp;utm_medium=instructor_cta"
+                       class="inline-block w-full rounded-xl bg-emerald-500 py-3.5 text-sm font-bold text-black transition hover:bg-emerald-400">
+                        Ver Calendario y Disponibilidad →
+                    </a>
+                    <a href="https://www.basecamp420.com/checkout?utm_source=parapentitis&amp;utm_medium=instructor_checkout"
+                       class="inline-block w-full rounded-xl border border-zinc-700 bg-zinc-950/60 py-3 text-sm font-semibold text-zinc-200 transition hover:bg-zinc-800">
+                        Ir Directo al Checkout Oficial
+                    </a>
+                </div>
             </div>
         </div>
     </section>
 
     <!-- Footer -->
-    <footer class="py-12 px-6 bg-zinc-950 text-center text-xs text-zinc-500">
-        <div class="mx-auto max-w-7xl flex flex-col sm:flex-row items-center justify-between gap-4">
-            <p>Â© 2026 Parapentitis â¢ FortÃ­n de las Flores, Veracruz. Aliado con Basecamp 420.</p>
-            <div class="flex gap-6">
-                <a href="https://www.basecamp420.com" target="_blank" class="hover:text-zinc-300 transition">Basecamp 420</a>
-                <a href="https://wa.me/522727258748" target="_blank" class="hover:text-zinc-300 transition">WhatsApp (272 725 8748)</a>
+    <footer class="py-12 px-6 bg-zinc-950 text-xs text-zinc-400">
+        <div class="mx-auto max-w-7xl flex flex-col lg:flex-row items-center justify-between gap-6">
+            <div class="text-center lg:text-left">
+                <p class="font-semibold text-zinc-200">© 2026 Parapentitis • Fortín de las Flores, Veracruz. Aliado oficial con Basecamp 420.</p>
+                <p class="mt-1 text-zinc-500">Teléfono de coordinación en campo: +52 272 725 8748 • Reservaciones 100% en línea.</p>
+            </div>
+            <div class="flex flex-wrap items-center justify-center gap-5">
+                <a href="https://www.basecamp420.com/vuelos" class="hover:text-emerald-400 transition">Vuelos</a>
+                <a href="https://www.basecamp420.com/cursos" class="hover:text-emerald-400 transition">Cursos APPI</a>
+                <a href="https://www.basecamp420.com/calendario" class="hover:text-emerald-400 transition">Calendario</a>
+                <a href="https://www.basecamp420.com/checkout" class="hover:text-emerald-400 transition">Checkout</a>
+                <span class="text-zinc-700">|</span>
+                <a href="https://www.youtube.com/@Basecamp420Trepacerros" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">YouTube @Basecamp420Trepacerros</a>
+                <a href="https://www.instagram.com/basecamp_420/" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">Instagram @basecamp_420</a>
+                <a href="https://www.facebook.com/Basecamp420Orizaba" target="_blank" rel="noopener noreferrer" class="hover:text-emerald-400 transition">Facebook</a>
             </div>
         </div>
     </footer>
 
 </body>
 </html>
-
